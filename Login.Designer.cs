@@ -56,7 +56,7 @@
 			// 
 			// panel2
 			// 
-			panel2.BackColor = Color.LightGray;
+			panel2.BackColor = Color.LightSkyBlue;
 			panel2.BorderStyle = BorderStyle.Fixed3D;
 			panel2.Controls.Add(pictureBox1);
 			panel2.Controls.Add(linkLabel3);
@@ -86,9 +86,10 @@
 			// linkLabel3
 			// 
 			linkLabel3.AutoSize = true;
-			linkLabel3.Location = new Point(221, 561);
+			linkLabel3.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold);
+			linkLabel3.Location = new Point(205, 561);
 			linkLabel3.Name = "linkLabel3";
-			linkLabel3.Size = new Size(33, 20);
+			linkLabel3.Size = new Size(41, 20);
 			linkLabel3.TabIndex = 9;
 			linkLabel3.TabStop = true;
 			linkLabel3.Text = "Exit";
@@ -108,7 +109,7 @@
 			// 
 			label2.AutoSize = true;
 			label2.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-			label2.Location = new Point(87, 329);
+			label2.Location = new Point(35, 329);
 			label2.Name = "label2";
 			label2.Size = new Size(85, 23);
 			label2.TabIndex = 7;
@@ -118,7 +119,7 @@
 			// 
 			label1.AutoSize = true;
 			label1.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-			label1.Location = new Point(87, 264);
+			label1.Location = new Point(35, 261);
 			label1.Name = "label1";
 			label1.Size = new Size(102, 23);
 			label1.TabIndex = 6;
@@ -128,10 +129,10 @@
 			// 
 			linkLabel2.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
 			linkLabel2.AutoSize = true;
-			linkLabel2.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-			linkLabel2.Location = new Point(87, 521);
+			linkLabel2.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold);
+			linkLabel2.Location = new Point(35, 521);
 			linkLabel2.Name = "linkLabel2";
-			linkLabel2.Size = new Size(76, 23);
+			linkLabel2.Size = new Size(80, 20);
 			linkLabel2.TabIndex = 5;
 			linkLabel2.TabStop = true;
 			linkLabel2.Text = "Register";
@@ -141,10 +142,10 @@
 			// 
 			linkLabel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
 			linkLabel1.AutoSize = true;
-			linkLabel1.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+			linkLabel1.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold);
 			linkLabel1.Location = new Point(312, 521);
 			linkLabel1.Name = "linkLabel1";
-			linkLabel1.Size = new Size(152, 23);
+			linkLabel1.Size = new Size(159, 20);
 			linkLabel1.TabIndex = 4;
 			linkLabel1.TabStop = true;
 			linkLabel1.Text = "Forgot password?";
@@ -156,9 +157,9 @@
 			btnLogin.BackColor = Color.Lime;
 			btnLogin.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
 			btnLogin.ForeColor = Color.White;
-			btnLogin.Location = new Point(87, 425);
+			btnLogin.Location = new Point(35, 422);
 			btnLogin.Name = "btnLogin";
-			btnLogin.Size = new Size(359, 53);
+			btnLogin.Size = new Size(436, 53);
 			btnLogin.TabIndex = 3;
 			btnLogin.Text = "Login";
 			btnLogin.UseVisualStyleBackColor = false;
@@ -168,11 +169,11 @@
 			// 
 			txtPasswordLogin.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
 			txtPasswordLogin.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-			txtPasswordLogin.Location = new Point(87, 355);
+			txtPasswordLogin.Location = new Point(35, 355);
 			txtPasswordLogin.Name = "txtPasswordLogin";
 			txtPasswordLogin.PasswordChar = '*';
 			txtPasswordLogin.PlaceholderText = "Password";
-			txtPasswordLogin.Size = new Size(359, 30);
+			txtPasswordLogin.Size = new Size(436, 30);
 			txtPasswordLogin.TabIndex = 2;
 			txtPasswordLogin.TextChanged += textBox2_TextChanged;
 			// 
@@ -180,10 +181,10 @@
 			// 
 			txtLoginName.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
 			txtLoginName.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-			txtLoginName.Location = new Point(87, 287);
+			txtLoginName.Location = new Point(35, 287);
 			txtLoginName.Name = "txtLoginName";
 			txtLoginName.PlaceholderText = "Login Name";
-			txtLoginName.Size = new Size(359, 30);
+			txtLoginName.Size = new Size(436, 30);
 			txtLoginName.TabIndex = 1;
 			// 
 			// FormLogin

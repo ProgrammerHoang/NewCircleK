@@ -53,7 +53,7 @@
 			// panel1
 			// 
 			panel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-			panel1.BackColor = Color.LightGray;
+			panel1.BackColor = Color.LightSkyBlue;
 			panel1.BorderStyle = BorderStyle.Fixed3D;
 			panel1.Controls.Add(label7);
 			panel1.Controls.Add(btnDeleteReceipt);

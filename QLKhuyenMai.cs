@@ -39,7 +39,7 @@ namespace DEMO04
 			{
 				DataGridViewRow row = datagridviewKM.Rows[e.RowIndex];
 
-				txtmkm.Text = row.Cells["IdKhuyenMai"].Value?.ToString();
+				txtmkm.Text = row.Cells["ID_KhuyenMai"].Value?.ToString();
 				txttkm.Text = row.Cells["TenKhuyenMai"].Value?.ToString();
 				txtptkm.Text = row.Cells["PhanTramKhuyenMai"].Value?.ToString();
 				txtdkad.Text = row.Cells["DieuKienApDung"].Value?.ToString();
@@ -54,6 +54,10 @@ namespace DEMO04
 					dtnkt.Value = nkt;
 				}
 			}
+			datagridviewKM.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+			datagridviewKM.RowHeadersVisible = false;
+			datagridviewKM.ReadOnly = true; // Không cho sửa trực tiếp
+			datagridviewKM.AllowUserToAddRows = false;
 		}
 
 		private void btnthem_Click(object sender, EventArgs e)
@@ -123,7 +127,7 @@ namespace DEMO04
 					string query = @"UPDATE KhuyenMai
                                      SET TenKhuyenMai = @Ten, PhanTramKhuyenMai = @PhanTram, 
                                          NgayBatDau = @NgayBD, NgayKetThuc = @NgayKT, DieuKienApDung = @DieuKien
-                                     WHERE IdKhuyenMai = @Id";
+                                     WHERE ID_KhuyenMai = @Id";
 					SqlCommand cmd = new SqlCommand(query, conn);
 					cmd.Parameters.AddWithValue("@Id", id);
 					cmd.Parameters.AddWithValue("@Ten", txttkm.Text.Trim());
@@ -160,7 +164,7 @@ namespace DEMO04
 			{
 				using (SqlConnection conn = new SqlConnection(connectionString))
 				{
-					string query = "DELETE FROM KhuyenMai WHERE IdKhuyenMai = @Id";
+					string query = "DELETE FROM KhuyenMai WHERE ID_KhuyenMai = @Id";
 					SqlCommand cmd = new SqlCommand(query, conn);
 					cmd.Parameters.AddWithValue("@Id", id);
 					conn.Open();

@@ -88,6 +88,7 @@
 			// 
 			AutoScaleDimensions = new SizeF(8F, 20F);
 			AutoScaleMode = AutoScaleMode.Font;
+			BackColor = Color.LightSkyBlue;
 			ClientSize = new Size(977, 667);
 			Controls.Add(panel1);
 			Name = "FormHelloGuests";

@@ -40,7 +40,6 @@
 			button5 = new Button();
 			button4 = new Button();
 			button3 = new Button();
-			btn_Account = new Button();
 			btnProduct = new Button();
 			panelLogo = new Panel();
 			pictureBox1 = new PictureBox();
@@ -63,7 +62,6 @@
 			panel1.Controls.Add(button5);
 			panel1.Controls.Add(button4);
 			panel1.Controls.Add(button3);
-			panel1.Controls.Add(btn_Account);
 			panel1.Controls.Add(btnProduct);
 			panel1.Controls.Add(panelLogo);
 			panel1.Dock = DockStyle.Left;
@@ -78,7 +76,7 @@
 			btnExitHome.Dock = DockStyle.Top;
 			btnExitHome.FlatStyle = FlatStyle.Flat;
 			btnExitHome.ForeColor = Color.Gainsboro;
-			btnExitHome.Location = new Point(0, 982);
+			btnExitHome.Location = new Point(0, 902);
 			btnExitHome.Name = "btnExitHome";
 			btnExitHome.Size = new Size(250, 80);
 			btnExitHome.TabIndex = 12;
@@ -91,19 +89,20 @@
 			button9.Dock = DockStyle.Top;
 			button9.FlatStyle = FlatStyle.Flat;
 			button9.ForeColor = Color.Gainsboro;
-			button9.Location = new Point(0, 902);
+			button9.Location = new Point(0, 822);
 			button9.Name = "button9";
 			button9.Size = new Size(250, 80);
 			button9.TabIndex = 11;
 			button9.Text = "Account Management";
 			button9.UseVisualStyleBackColor = true;
+			button9.Click += button9_Click;
 			// 
 			// button8
 			// 
 			button8.Dock = DockStyle.Top;
 			button8.FlatStyle = FlatStyle.Flat;
 			button8.ForeColor = Color.Gainsboro;
-			button8.Location = new Point(0, 822);
+			button8.Location = new Point(0, 742);
 			button8.Name = "button8";
 			button8.Size = new Size(250, 80);
 			button8.TabIndex = 10;
@@ -116,7 +115,7 @@
 			button2.Dock = DockStyle.Top;
 			button2.FlatStyle = FlatStyle.Flat;
 			button2.ForeColor = Color.Gainsboro;
-			button2.Location = new Point(0, 742);
+			button2.Location = new Point(0, 662);
 			button2.Name = "button2";
 			button2.Size = new Size(250, 80);
 			button2.TabIndex = 9;
@@ -129,7 +128,7 @@
 			button1.Dock = DockStyle.Top;
 			button1.FlatStyle = FlatStyle.Flat;
 			button1.ForeColor = Color.Gainsboro;
-			button1.Location = new Point(0, 662);
+			button1.Location = new Point(0, 582);
 			button1.Name = "button1";
 			button1.Size = new Size(250, 80);
 			button1.TabIndex = 8;
@@ -142,7 +141,7 @@
 			button7.Dock = DockStyle.Top;
 			button7.FlatStyle = FlatStyle.Flat;
 			button7.ForeColor = Color.Gainsboro;
-			button7.Location = new Point(0, 582);
+			button7.Location = new Point(0, 502);
 			button7.Name = "button7";
 			button7.Size = new Size(250, 80);
 			button7.TabIndex = 7;
@@ -155,7 +154,7 @@
 			button6.Dock = DockStyle.Top;
 			button6.FlatStyle = FlatStyle.Flat;
 			button6.ForeColor = Color.Gainsboro;
-			button6.Location = new Point(0, 502);
+			button6.Location = new Point(0, 422);
 			button6.Name = "button6";
 			button6.Size = new Size(250, 80);
 			button6.TabIndex = 6;
@@ -168,49 +167,39 @@
 			button5.Dock = DockStyle.Top;
 			button5.FlatStyle = FlatStyle.Flat;
 			button5.ForeColor = Color.Gainsboro;
-			button5.Location = new Point(0, 422);
+			button5.Location = new Point(0, 342);
 			button5.Name = "button5";
 			button5.Size = new Size(250, 80);
 			button5.TabIndex = 5;
 			button5.Text = "Invoice Details";
 			button5.UseVisualStyleBackColor = true;
+			button5.Click += button5_Click;
 			// 
 			// button4
 			// 
 			button4.Dock = DockStyle.Top;
 			button4.FlatStyle = FlatStyle.Flat;
 			button4.ForeColor = Color.Gainsboro;
-			button4.Location = new Point(0, 342);
+			button4.Location = new Point(0, 262);
 			button4.Name = "button4";
 			button4.Size = new Size(250, 80);
 			button4.TabIndex = 4;
 			button4.Text = "Invoices";
 			button4.UseVisualStyleBackColor = true;
+			button4.Click += button4_Click;
 			// 
 			// button3
 			// 
 			button3.Dock = DockStyle.Top;
 			button3.FlatStyle = FlatStyle.Flat;
 			button3.ForeColor = Color.Gainsboro;
-			button3.Location = new Point(0, 262);
+			button3.Location = new Point(0, 182);
 			button3.Name = "button3";
 			button3.Size = new Size(250, 80);
 			button3.TabIndex = 3;
 			button3.Text = "Customers";
 			button3.UseVisualStyleBackColor = true;
 			button3.Click += button3_Click;
-			// 
-			// btn_Account
-			// 
-			btn_Account.Dock = DockStyle.Top;
-			btn_Account.FlatStyle = FlatStyle.Flat;
-			btn_Account.ForeColor = Color.Gainsboro;
-			btn_Account.Location = new Point(0, 182);
-			btn_Account.Name = "btn_Account";
-			btn_Account.Size = new Size(250, 80);
-			btn_Account.TabIndex = 2;
-			btn_Account.Text = "Account";
-			btn_Account.UseVisualStyleBackColor = true;
 			// 
 			// btnProduct
 			// 
@@ -249,6 +238,7 @@
 			// 
 			// panelBody
 			// 
+			panelBody.BackColor = Color.LightSkyBlue;
 			panelBody.Dock = DockStyle.Fill;
 			panelBody.Location = new Point(250, 0);
 			panelBody.Name = "panelBody";
@@ -282,7 +272,6 @@
 		private Button button5;
 		private Button button4;
 		private Button button3;
-		private Button btn_Account;
 		private Button button9;
 		private Button button8;
 		private Button button2;

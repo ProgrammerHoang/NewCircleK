@@ -183,6 +183,10 @@ namespace ASM22
 				txt_DiaChi.Text = row.Cells["DiaChi"].Value.ToString();
 				dateTimePicker1.Value = Convert.ToDateTime(row.Cells["NgaySinh"].Value);
 			}
+			dgv_NhanVien.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+			dgv_NhanVien.RowHeadersVisible = false;
+			dgv_NhanVien.ReadOnly = true; // Không cho sửa trực tiếp
+			dgv_NhanVien.AllowUserToAddRows = false;
 		}
 	}
 }

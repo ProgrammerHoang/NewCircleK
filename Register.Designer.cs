@@ -40,7 +40,7 @@
 			label2 = new Label();
 			label1 = new Label();
 			dtpRegister = new DateTimePicker();
-			txtPhoneRegister = new TextBox();
+			txtPhoneRegister_KeyPress = new TextBox();
 			txtAddressRegister = new TextBox();
 			txtNameRegister = new TextBox();
 			panel1.SuspendLayout();
@@ -48,7 +48,7 @@
 			// 
 			// panel1
 			// 
-			panel1.BackColor = Color.LightGray;
+			panel1.BackColor = Color.LightSkyBlue;
 			panel1.BorderStyle = BorderStyle.Fixed3D;
 			panel1.Controls.Add(lbCombackRegister);
 			panel1.Controls.Add(chkAgree);
@@ -61,7 +61,7 @@
 			panel1.Controls.Add(label2);
 			panel1.Controls.Add(label1);
 			panel1.Controls.Add(dtpRegister);
-			panel1.Controls.Add(txtPhoneRegister);
+			panel1.Controls.Add(txtPhoneRegister_KeyPress);
 			panel1.Controls.Add(txtAddressRegister);
 			panel1.Controls.Add(txtNameRegister);
 			panel1.Location = new Point(0, 0);
@@ -72,9 +72,10 @@
 			// lbCombackRegister
 			// 
 			lbCombackRegister.AutoSize = true;
-			lbCombackRegister.Location = new Point(502, 469);
+			lbCombackRegister.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+			lbCombackRegister.Location = new Point(486, 467);
 			lbCombackRegister.Name = "lbCombackRegister";
-			lbCombackRegister.Size = new Size(83, 20);
+			lbCombackRegister.Size = new Size(99, 23);
 			lbCombackRegister.TabIndex = 16;
 			lbCombackRegister.TabStop = true;
 			lbCombackRegister.Text = "Come back";
@@ -96,9 +97,11 @@
 			btnRegister.BackColor = Color.Lime;
 			btnRegister.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
 			btnRegister.ForeColor = Color.White;
-			btnRegister.Location = new Point(114, 499);
+			//btnRegister.Image = Properties.Resources.Register;
+			btnRegister.ImageAlign = ContentAlignment.MiddleLeft;
+			btnRegister.Location = new Point(218, 499);
 			btnRegister.Name = "btnRegister";
-			btnRegister.Size = new Size(471, 51);
+			btnRegister.Size = new Size(260, 51);
 			btnRegister.TabIndex = 14;
 			btnRegister.Text = "Register Now";
 			btnRegister.UseVisualStyleBackColor = false;
@@ -182,14 +185,14 @@
 			dtpRegister.Size = new Size(471, 30);
 			dtpRegister.TabIndex = 4;
 			// 
-			// txtPhoneRegister
+			// txtPhoneRegister_KeyPress
 			// 
-			txtPhoneRegister.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-			txtPhoneRegister.Location = new Point(114, 255);
-			txtPhoneRegister.Name = "txtPhoneRegister";
-			txtPhoneRegister.PlaceholderText = "Phone Number";
-			txtPhoneRegister.Size = new Size(471, 30);
-			txtPhoneRegister.TabIndex = 3;
+			txtPhoneRegister_KeyPress.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+			txtPhoneRegister_KeyPress.Location = new Point(114, 255);
+			txtPhoneRegister_KeyPress.Name = "txtPhoneRegister_KeyPress";
+			txtPhoneRegister_KeyPress.PlaceholderText = "Phone Number";
+			txtPhoneRegister_KeyPress.Size = new Size(471, 30);
+			txtPhoneRegister_KeyPress.TabIndex = 3;
 			// 
 			// txtAddressRegister
 			// 
@@ -227,7 +230,7 @@
 		private Panel panel1;
 		private Label label1;
 		private DateTimePicker dtpRegister;
-		private TextBox txtPhoneRegister;
+		private TextBox txtPhoneRegister_KeyPress;
 		private TextBox txtAddressRegister;
 		private TextBox txtNameRegister;
 		private Label label5;

@@ -1,6 +1,8 @@
 ﻿using ASM22;
 using DEMO04;
-using DuAn1_CuaHangTienLoiCircleK;
+using DEMOCC01;
+using dua1C_;
+using duan1_cuahangtienloi;
 
 namespace Nhom02_CircleK_DA01
 {
@@ -79,7 +81,7 @@ namespace Nhom02_CircleK_DA01
 
 		private void button1_Click(object sender, EventArgs e)
 		{
-			OpenChildForm(new FormChamCong());
+			OpenChildForm(new FormQLChamCong());
 		}
 
 		private void button8_Click(object sender, EventArgs e)
@@ -94,7 +96,22 @@ namespace Nhom02_CircleK_DA01
 
 		private void btnProduct_Click(object sender, EventArgs e)
 		{
-			OpenChildForm(new FormQuanLySanPham());
+			OpenChildForm(new FormQLSanPham());
+		}
+
+		private void button4_Click(object sender, EventArgs e)
+		{
+			OpenChildForm(new FormHoaDon());
+		}
+
+		private void button5_Click(object sender, EventArgs e)
+		{
+			OpenChildForm(new FormHoaDonChiTiet());
+		}
+
+		private void button9_Click(object sender, EventArgs e)
+		{
+			OpenChildForm(new FormAccountManagement());
 		}
 	}
 }

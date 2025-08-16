@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Nhom02_CircleK_DA01")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a19d59b25ed33ebc779ada18e2bc4a379d8dde0d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b2d5308066076a28a7e4c9a48a32ee6fc0267e4e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Nhom02_CircleK_DA01")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Nhom02_CircleK_DA01")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

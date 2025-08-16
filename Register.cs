@@ -27,12 +27,19 @@ namespace Nhom02_CircleK_DA01
 		{
 			string name = txtNameRegister.Text.Trim();
 			DateTime dob = dtpRegister.Value;
-			string phone = txtPhoneRegister.Text.Trim();
+			string phone = txtPhoneRegister_KeyPress.Text.Trim();
 			string address = txtAddressRegister.Text.Trim();
 			string password = txtPasswordRegister.Text;
 
+			// Kiểm tra xem số điện thoại có chứa ký tự không phải số không
+			if (!phone.All(char.IsDigit))
+			{
+				MessageBox.Show("Số điện thoại chỉ được phép chứa các chữ số!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+				return;
+			}
+
 			if (string.IsNullOrWhiteSpace(txtNameRegister.Text) ||
-				string.IsNullOrWhiteSpace(txtPhoneRegister.Text) ||
+				string.IsNullOrWhiteSpace(txtPhoneRegister_KeyPress.Text) ||
 				string.IsNullOrWhiteSpace(txtAddressRegister.Text) ||
 				//string.IsNullOrWhiteSpace(txtPasswordRegister.Text) ||
 				!chkAgree.Checked)
@@ -44,6 +51,10 @@ namespace Nhom02_CircleK_DA01
 			string passwordHash = HashPassword(password); // Mã hóa mật khẩu
 
 			SaveToDatabase(name, dob, phone, address, passwordHash);
+
+			FormLogin formLogin = new FormLogin();
+			formLogin.Show();
+			this.Hide();
 		}
 
 		private string HashPassword(string password)
@@ -84,5 +95,6 @@ namespace Nhom02_CircleK_DA01
 			formLogin.Show();
 			this.Hide();
 		}
+
 	}
 }

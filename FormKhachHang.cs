@@ -169,6 +169,10 @@ namespace ASM22
 				txt_DiaChi.Text = row.Cells["DiaChi"].Value.ToString();
 				dateTimePicker2.Value = Convert.ToDateTime(row.Cells["NgaySinh"].Value);
 			}
+			dgv_KhachHang.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+			dgv_KhachHang.RowHeadersVisible = false;
+			dgv_KhachHang.ReadOnly = true; // Không cho sửa trực tiếp
+			dgv_KhachHang.AllowUserToAddRows = false;
 		}
 
 		private void FormKhachHang_Load(object sender, EventArgs e)

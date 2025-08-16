@@ -1,6 +1,6 @@
-﻿namespace DEMO04
+﻿namespace DEMOCC01
 {
-    partial class FormChamCong
+    partial class FormQLChamCong
     {
         /// <summary>
         ///  Required designer variable.
@@ -39,7 +39,7 @@
 			panel1 = new Panel();
 			btntim = new Button();
 			panel2 = new Panel();
-			datagridviewKM_CellContentClick = new DataGridView();
+			dataGridView1 = new DataGridView();
 			panel3 = new Panel();
 			btnXoa = new Button();
 			btnSua = new Button();
@@ -53,7 +53,7 @@
 			txtgrc = new TextBox();
 			panel1.SuspendLayout();
 			panel2.SuspendLayout();
-			((System.ComponentModel.ISupportInitialize)datagridviewKM_CellContentClick).BeginInit();
+			((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
 			panel3.SuspendLayout();
 			SuspendLayout();
 			// 
@@ -134,7 +134,7 @@
 			label7.AutoSize = true;
 			label7.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
 			label7.ForeColor = Color.FromArgb(64, 64, 64);
-			label7.Location = new Point(467, 19);
+			label7.Location = new Point(429, 21);
 			label7.Name = "label7";
 			label7.RightToLeft = RightToLeft.No;
 			label7.Size = new Size(158, 23);
@@ -143,15 +143,15 @@
 			// 
 			// txttim
 			// 
-			txttim.Location = new Point(631, 19);
+			txttim.Location = new Point(593, 21);
 			txttim.Name = "txttim";
-			txttim.Size = new Size(176, 27);
+			txttim.Size = new Size(504, 27);
 			txttim.TabIndex = 12;
 			// 
 			// panel1
 			// 
 			panel1.Controls.Add(btntim);
-			panel1.Location = new Point(827, 16);
+			panel1.Location = new Point(1125, 19);
 			panel1.Name = "panel1";
 			panel1.Size = new Size(94, 30);
 			panel1.TabIndex = 14;
@@ -169,20 +169,21 @@
 			// 
 			// panel2
 			// 
-			panel2.Controls.Add(datagridviewKM_CellContentClick);
+			panel2.Controls.Add(dataGridView1);
 			panel2.Location = new Point(430, 52);
 			panel2.Name = "panel2";
-			panel2.Size = new Size(629, 544);
+			panel2.Size = new Size(789, 544);
 			panel2.TabIndex = 15;
 			// 
-			// datagridviewKM_CellContentClick
+			// dataGridView1
 			// 
-			datagridviewKM_CellContentClick.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			datagridviewKM_CellContentClick.Location = new Point(3, 3);
-			datagridviewKM_CellContentClick.Name = "datagridviewKM_CellContentClick";
-			datagridviewKM_CellContentClick.RowHeadersWidth = 51;
-			datagridviewKM_CellContentClick.Size = new Size(623, 529);
-			datagridviewKM_CellContentClick.TabIndex = 0;
+			dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+			dataGridView1.Location = new Point(-1, 2);
+			dataGridView1.Name = "dataGridView1";
+			dataGridView1.RowHeadersWidth = 51;
+			dataGridView1.Size = new Size(790, 539);
+			dataGridView1.TabIndex = 0;
+			dataGridView1.CellContentClick += dataGridView1_CellContentClick_1;
 			// 
 			// panel3
 			// 
@@ -289,12 +290,12 @@
 			txtgrc.Size = new Size(247, 27);
 			txtgrc.TabIndex = 10;
 			// 
-			// FormChamCong
+			// FormQLChamCong
 			// 
 			AutoScaleDimensions = new SizeF(8F, 20F);
 			AutoScaleMode = AutoScaleMode.Font;
-			BackColor = SystemColors.GradientInactiveCaption;
-			ClientSize = new Size(1059, 596);
+			BackColor = Color.LightSkyBlue;
+			ClientSize = new Size(1241, 596);
 			Controls.Add(txtgrc);
 			Controls.Add(panel3);
 			Controls.Add(panel2);
@@ -312,12 +313,13 @@
 			Controls.Add(label3);
 			Controls.Add(label2);
 			Controls.Add(label1);
-			Name = "FormChamCong";
+			Name = "FormQLChamCong";
 			StartPosition = FormStartPosition.CenterScreen;
 			Text = "Quản Lý Chấm Công";
+			Load += FormQLChamCong_Load;
 			panel1.ResumeLayout(false);
 			panel2.ResumeLayout(false);
-			((System.ComponentModel.ISupportInitialize)datagridviewKM_CellContentClick).EndInit();
+			((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
 			panel3.ResumeLayout(false);
 			ResumeLayout(false);
 			PerformLayout();
@@ -347,6 +349,6 @@
         private TextBox txtgvc;
         private TextBox txtgc;
         private TextBox txtgrc;
-        private DataGridView datagridviewKM_CellContentClick;
+        private DataGridView dataGridView1;
     }
 }

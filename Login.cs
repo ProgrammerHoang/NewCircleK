@@ -9,6 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Security.Cryptography;
 using Microsoft.Data.SqlClient;
+using Nhom02_CircleK_DA01.Models;
 
 namespace Nhom02_CircleK_DA01
 {
@@ -64,8 +65,31 @@ namespace Nhom02_CircleK_DA01
 
 					int count = (int)cmd.ExecuteScalar();
 
+					// 🔥 Lấy thông tin nhân viên nếu count == 1
+					string detailQuery = "SELECT * FROM NhanVien WHERE TenNhanVien = @LoginName AND Password = @Password";
+					SqlCommand detailCmd = new SqlCommand(detailQuery, conn);
+					detailCmd.Parameters.AddWithValue("@LoginName", loginName);
+					detailCmd.Parameters.AddWithValue("@Password", password);
+					SqlDataReader reader = detailCmd.ExecuteReader();
+
 					if (count == 1)
 					{
+						// 🔥 Đọc dữ liệu nhân viên
+						if (reader.Read())
+						{
+							NhanVien nv = new NhanVien()
+							{
+								IdNhanVien = Convert.ToInt32(reader["ID_NhanVien"]),
+								TenNhanVien = reader["TenNhanVien"].ToString(),
+								NgaySinh = Convert.ToDateTime(reader["NgaySinh"]),
+								SoDienThoai = reader["SoDienThoai"].ToString(),
+								DiaChi = reader["DiaChi"].ToString(),
+							};
+
+							Session.CurrentNhanVien = nv; // Lưu vào Session
+						}
+						reader.Close();
+
 						MessageBox.Show("Đăng nhập thành công!", "Thông báo");
 
 						// Mở Form ChaoKhach
@@ -95,6 +119,7 @@ namespace Nhom02_CircleK_DA01
 					MessageBox.Show("Lỗi kết nối: " + ex.Message);
 				}
 			}
+
 		}
 
 		private void linkLabel3_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)

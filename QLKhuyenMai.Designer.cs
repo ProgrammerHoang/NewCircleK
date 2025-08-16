@@ -245,7 +245,7 @@
 			// 
 			AutoScaleDimensions = new SizeF(8F, 20F);
 			AutoScaleMode = AutoScaleMode.Font;
-			BackColor = SystemColors.GradientInactiveCaption;
+			BackColor = Color.LightSkyBlue;
 			ClientSize = new Size(1059, 596);
 			Controls.Add(panel2);
 			Controls.Add(panel1);

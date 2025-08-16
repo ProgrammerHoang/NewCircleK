@@ -32,7 +32,6 @@
 			backgroundWorker2 = new System.ComponentModel.BackgroundWorker();
 			backgroundWorker3 = new System.ComponentModel.BackgroundWorker();
 			dgv_NhanVien = new DataGridView();
-			btn_QuanLy = new Button();
 			txt_TimKiem = new TextBox();
 			btn_Xoa = new Button();
 			btn_Sua = new Button();
@@ -55,38 +54,26 @@
 			// dgv_NhanVien
 			// 
 			dgv_NhanVien.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			dgv_NhanVien.Location = new Point(141, 221);
+			dgv_NhanVien.Location = new Point(141, 269);
 			dgv_NhanVien.Name = "dgv_NhanVien";
 			dgv_NhanVien.RowHeadersWidth = 51;
-			dgv_NhanVien.Size = new Size(644, 261);
+			dgv_NhanVien.Size = new Size(871, 310);
 			dgv_NhanVien.TabIndex = 2;
 			dgv_NhanVien.CellContentClick += dgv_NhanVien_CellContentClick_1;
-			// 
-			// btn_QuanLy
-			// 
-			btn_QuanLy.BackColor = Color.Lime;
-			btn_QuanLy.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
-			btn_QuanLy.Location = new Point(20, 427);
-			btn_QuanLy.Name = "btn_QuanLy";
-			btn_QuanLy.Size = new Size(94, 55);
-			btn_QuanLy.TabIndex = 17;
-			btn_QuanLy.Text = "Khách Hàng";
-			btn_QuanLy.UseVisualStyleBackColor = false;
-			btn_QuanLy.Click += btn_QuanLy_Click;
 			// 
 			// txt_TimKiem
 			// 
 			txt_TimKiem.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
-			txt_TimKiem.Location = new Point(540, 173);
+			txt_TimKiem.Location = new Point(800, 179);
 			txt_TimKiem.Name = "txt_TimKiem";
-			txt_TimKiem.Size = new Size(238, 30);
+			txt_TimKiem.Size = new Size(362, 30);
 			txt_TimKiem.TabIndex = 16;
 			// 
 			// btn_Xoa
 			// 
-			btn_Xoa.BackColor = Color.Lime;
+			btn_Xoa.BackColor = Color.Red;
 			btn_Xoa.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
-			btn_Xoa.Location = new Point(20, 362);
+			btn_Xoa.Location = new Point(25, 472);
 			btn_Xoa.Name = "btn_Xoa";
 			btn_Xoa.Size = new Size(94, 48);
 			btn_Xoa.TabIndex = 15;
@@ -95,9 +82,9 @@
 			// 
 			// btn_Sua
 			// 
-			btn_Sua.BackColor = Color.Lime;
+			btn_Sua.BackColor = Color.Gold;
 			btn_Sua.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
-			btn_Sua.Location = new Point(20, 287);
+			btn_Sua.Location = new Point(25, 386);
 			btn_Sua.Name = "btn_Sua";
 			btn_Sua.Size = new Size(94, 52);
 			btn_Sua.TabIndex = 14;
@@ -108,7 +95,7 @@
 			// 
 			btn_Them.BackColor = Color.Lime;
 			btn_Them.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
-			btn_Them.Location = new Point(20, 221);
+			btn_Them.Location = new Point(25, 302);
 			btn_Them.Name = "btn_Them";
 			btn_Them.Size = new Size(94, 48);
 			btn_Them.TabIndex = 13;
@@ -119,11 +106,15 @@
 			// 
 			btn_TimKiem.BackColor = Color.Silver;
 			btn_TimKiem.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
-			btn_TimKiem.Location = new Point(396, 171);
+			btn_TimKiem.ForeColor = Color.Black;
+			//btn_TimKiem.Image = Nhom02_CircleK_DA01.Properties.Resources.Search;
+			btn_TimKiem.ImageAlign = ContentAlignment.MiddleLeft;
+			btn_TimKiem.Location = new Point(630, 179);
 			btn_TimKiem.Name = "btn_TimKiem";
-			btn_TimKiem.Size = new Size(97, 29);
+			btn_TimKiem.Size = new Size(164, 42);
 			btn_TimKiem.TabIndex = 12;
 			btn_TimKiem.Text = "Tìm Kiếm ";
+			btn_TimKiem.TextAlign = ContentAlignment.MiddleRight;
 			btn_TimKiem.UseVisualStyleBackColor = false;
 			// 
 			// txt_SoDienThoai
@@ -131,7 +122,7 @@
 			txt_SoDienThoai.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
 			txt_SoDienThoai.Location = new Point(141, 168);
 			txt_SoDienThoai.Name = "txt_SoDienThoai";
-			txt_SoDienThoai.Size = new Size(178, 30);
+			txt_SoDienThoai.Size = new Size(356, 30);
 			txt_SoDienThoai.TabIndex = 11;
 			// 
 			// txt_TenNhanVien
@@ -139,7 +130,7 @@
 			txt_TenNhanVien.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
 			txt_TenNhanVien.Location = new Point(141, 125);
 			txt_TenNhanVien.Name = "txt_TenNhanVien";
-			txt_TenNhanVien.Size = new Size(178, 30);
+			txt_TenNhanVien.Size = new Size(356, 30);
 			txt_TenNhanVien.TabIndex = 10;
 			// 
 			// txt_MaNhanVien
@@ -147,30 +138,31 @@
 			txt_MaNhanVien.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
 			txt_MaNhanVien.Location = new Point(141, 86);
 			txt_MaNhanVien.Name = "txt_MaNhanVien";
-			txt_MaNhanVien.Size = new Size(178, 30);
+			txt_MaNhanVien.Size = new Size(356, 30);
 			txt_MaNhanVien.TabIndex = 9;
 			// 
 			// txt_DiaChi
 			// 
 			txt_DiaChi.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
-			txt_DiaChi.Location = new Point(540, 132);
+			txt_DiaChi.Location = new Point(774, 128);
 			txt_DiaChi.Name = "txt_DiaChi";
-			txt_DiaChi.Size = new Size(238, 30);
+			txt_DiaChi.Size = new Size(362, 30);
 			txt_DiaChi.TabIndex = 8;
 			// 
 			// dateTimePicker1
 			// 
 			dateTimePicker1.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
-			dateTimePicker1.Location = new Point(540, 95);
+			dateTimePicker1.Location = new Point(774, 91);
 			dateTimePicker1.Name = "dateTimePicker1";
-			dateTimePicker1.Size = new Size(238, 30);
+			dateTimePicker1.Size = new Size(362, 30);
 			dateTimePicker1.TabIndex = 7;
 			// 
 			// label8
 			// 
 			label8.AutoSize = true;
 			label8.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
-			label8.Location = new Point(396, 132);
+			label8.ForeColor = Color.Black;
+			label8.Location = new Point(630, 128);
 			label8.Name = "label8";
 			label8.Size = new Size(73, 23);
 			label8.TabIndex = 6;
@@ -190,7 +182,8 @@
 			// 
 			label10.AutoSize = true;
 			label10.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold);
-			label10.Location = new Point(396, 89);
+			label10.ForeColor = Color.Black;
+			label10.Location = new Point(630, 85);
 			label10.Name = "label10";
 			label10.Size = new Size(97, 23);
 			label10.TabIndex = 4;
@@ -221,7 +214,7 @@
 			label14.AutoSize = true;
 			label14.Font = new Font("Times New Roman", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
 			label14.ForeColor = Color.Black;
-			label14.Location = new Point(229, 9);
+			label14.Location = new Point(441, 21);
 			label14.Name = "label14";
 			label14.Size = new Size(318, 38);
 			label14.TabIndex = 0;
@@ -231,11 +224,10 @@
 			// 
 			AutoScaleDimensions = new SizeF(8F, 20F);
 			AutoScaleMode = AutoScaleMode.Font;
-			BackColor = SystemColors.GradientActiveCaption;
-			ClientSize = new Size(790, 488);
+			BackColor = Color.LightSkyBlue;
+			ClientSize = new Size(1174, 591);
 			Controls.Add(dgv_NhanVien);
 			Controls.Add(txt_TimKiem);
-			Controls.Add(btn_QuanLy);
 			Controls.Add(btn_TimKiem);
 			Controls.Add(btn_Them);
 			Controls.Add(label9);
@@ -280,6 +272,5 @@
         private Label label11;
         private Label label13;
         private Label label14;
-        private Button btn_QuanLy;
     }
 }

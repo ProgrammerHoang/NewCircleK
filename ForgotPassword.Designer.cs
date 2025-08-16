@@ -160,7 +160,7 @@
 			// 
 			AutoScaleDimensions = new SizeF(8F, 20F);
 			AutoScaleMode = AutoScaleMode.Font;
-			BackColor = Color.LightGray;
+			BackColor = Color.LightSkyBlue;
 			ClientSize = new Size(800, 531);
 			Controls.Add(btnExitFGPW);
 			Controls.Add(btnReset);
